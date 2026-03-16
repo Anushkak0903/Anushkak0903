@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Anushka Kamble 👩🏻‍💻🧬
 
-<!--
-**Anushkak0903/Anushkak0903** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final year B.Tech Biotechnology student at DY Patil Pune.
+I work at the intersection of computational biology and biotech strategy — because understanding biology is only half the job.
 
-Here are some ideas to get you started:
+🔬 Currently building projects in:
+- Cancer gene expression analysis
+- Protein structure & drug docking
+- Bioinformatics pipelines on public datasets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Interested in: Genomics · Drug Discovery · Cancer Research · Biotech Consulting
+📍 Pune, India → Wherever the work takes me
+
+💬 Always open to collaborations, internships, and conversations about turning data into decisions.
